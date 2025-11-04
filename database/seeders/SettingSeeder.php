@@ -98,7 +98,7 @@ class SettingSeeder extends Seeder
             ],
             [
                 'name' => 'stripe_secretkey',
-                'val' => 'sk_test_CG2JhAIXvVWDeFUFqtUizO4N00zmvm7o8J',
+                'val' => '',
                 'type' =>'str_payment_method',
             ],
             [
@@ -143,7 +143,7 @@ class SettingSeeder extends Seeder
             ],
             [
                 'name' => 'flutterwave_secretkey',
-                'val' => 'FLWSECK_TEST-76e58fc4d85dd2c3fc01ea7ef5b9e2bb-X',
+                'val' => '',
                 'type' =>'flutterwave_payment_method',
             ],
             [
